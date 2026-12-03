@@ -172,6 +172,20 @@ body {
     font-size: 3em;
     font-weight: bold;
 }
+/*Added submit button next to start over to submit time to local storage*/
+#submit {
+    padding: .5em 1em;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #E95D0F;
+    background: white ;
+    border: 10px solid #E95D0F;
+}
+
+#submit:hover {
+    color: white;
+    background-color: #E95D0F;
+}
 
 #reset {
     padding: .5em 1em;
@@ -185,4 +199,16 @@ body {
 #reset:hover {
     color: white;
     background-color: #E95D0F;
+}
+
+.leaderboard {
+    margin-inline: auto;
+    padding: 2em 2em;
+    background-color: #ededed;
+    text-align: center;
+}
+.leaderboard ol {
+    list-style-type: none;
+    /* text-align: center; */
+    padding: 0;
 }
